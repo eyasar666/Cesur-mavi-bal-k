@@ -34,7 +34,7 @@ jobs:
       - name: Web dosyalarını hazırla
         run: |
           mkdir -p www resources
-          cp index.html www/index.html
+          cp index.html oyun.js oyun.pak www/
           cp icon.png resources/icon.png
           cp splash.png resources/splash.png
 
